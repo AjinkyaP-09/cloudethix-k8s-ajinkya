@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: release-nginx
+  labels:
+    app.kubernetes.io/name: release-nginx
+spec:
+  containers:
+  - name: release-nginx
+    image: ajinkyap009/cloudethix_release_nginx_ajinkya:01
+    ports:
+      - containerPort: 80

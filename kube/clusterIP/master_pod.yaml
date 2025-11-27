@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: master-nginx
+  labels:
+    app.kubernetes.io/name: master-nginx
+spec:
+  containers:
+  - name: master-nginx
+    image: ajinkyap009/cloudethix_master_nginx_ajinkya:01
+    ports:
+      - containerPort: 80
